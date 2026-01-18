@@ -113,13 +113,11 @@
 }
 
 .chatbot-body {
-  flex: 1;
-  padding: 20px;
-  overflow-y: auto;
-  background: var(--light-bg);
-  background-image: radial-gradient(var(--gray) 1px, transparent 1px);
-  background-size: 15px 15px;
-  background-position: center center;
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: white; /* تغيير الخلفية إلى لون أبيض ساد */
+    /* تم إزالة background-image و background-size و background-position */
 }
 
 .chatbot-message {
